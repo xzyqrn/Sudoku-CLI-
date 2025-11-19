@@ -41,4 +41,5 @@ py -3 Sudoku.py
 - The module exposes `generate_board()` for programmatic use
 
 ## Author
-by xzyqrn
+- by xzyqrn
+- My first game I built mostly on my own with very little AI assistance.
